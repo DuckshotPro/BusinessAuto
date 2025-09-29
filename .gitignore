@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Security - NEVER commit these
+.env
+.security_keys
+*.key
+*.pem
+automation_config.env
+
+# Logs
+*.log
+logs/*.log
+
+# Process IDs
+pids/*.pid
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Automation specific
+automation_dashboard.db
+temp/
+cache/
